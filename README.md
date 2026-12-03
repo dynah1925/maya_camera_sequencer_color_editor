@@ -24,6 +24,7 @@ csce.show_color_editor()
 タイムラインでShotを選択し、「レンダー」タブで
 「選択Shotのみ（Maya元フレーム範囲）」をオンにします。
 出力先と形式を指定し、「プラン確認」(しなくても動きます)→「1枚テスト」→「レンダリング」と進みます。
+
 <img width="1536" height="1024" alt="Mayaショット編集の基本手順" src="https://github.com/user-attachments/assets/847aa550-be90-4539-8b94-193fe496146e" />
 
 ## ライセンス
