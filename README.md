@@ -1,0 +1,2 @@
+# maya_camera_sequencer_color_editor
+Maya 2026向けのカメラシーケンサー拡張ツール
