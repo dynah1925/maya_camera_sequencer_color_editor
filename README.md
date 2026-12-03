@@ -39,7 +39,6 @@ print(cmds.internalVar(userScriptDir=True))
 https://github.com/user-attachments/assets/19754ef4-8a64-4798-bb23-aa39c1e201ad
 
 
-https://github.com/user-attachments/assets/171e2886-8226-479a-bcb7-6fd64b01861d
 
 
 
@@ -110,6 +109,10 @@ IN／OUT点は**プレビューする範囲**を指定します。Shotの長さ�
 4. **「プラン確認」→「1枚テスト」→「レンダリング」** の順に進みます。
 
 このモードでは、選んだShotの**Maya元フレーム範囲**を書き出します。Sequence上で編集したカット順の映像をまとめて書き出す場合は、**「選択Shotのみ」** をオフにして **「Sequence順・全Shot」** を使います。
+
+https://github.com/user-attachments/assets/171e2886-8226-479a-bcb7-6fd64b01861d
+
+
 
 After Effectsに画像連番を持っていく場合は、必要に応じて **「AE_Import_SEQ.jsxも作成」** をオンにします。
 
