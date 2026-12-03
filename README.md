@@ -1,6 +1,5 @@
 
 
-https://github.com/user-attachments/assets/19754ef4-8a64-4798-bb23-aa39c1e201ad
 
 
 Maya 2026向けのカメラシーケンサー拡張ツールです。Maya標準のShotを使って、カットの並べ替え、色分け、マーカー、音声プレビュー、画像連番の書き出しができます。
@@ -35,6 +34,16 @@ print(cmds.internalVar(userScriptDir=True))
 5. 編集内容を残すには、Mayaのシーンを保存します。
 
 **Maya開始・終了**は、元のアニメーションから使うフレーム範囲です。**Sequence開始**は、編集後のタイムラインでそのカットをどこに置くかです。たとえば、Mayaの101〜124fを使うShotをSequenceの1fに置くと、編集後の1f目にMayaの101fが映ります。
+
+
+https://github.com/user-attachments/assets/19754ef4-8a64-4798-bb23-aa39c1e201ad
+
+
+https://github.com/user-attachments/assets/171e2886-8226-479a-bcb7-6fd64b01861d
+
+
+
+
 
 ## AEのワークエリア感覚で使えるIN／OUT点
 
