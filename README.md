@@ -1,8 +1,8 @@
-# Maya カメラシーケンサー カラーエディター V48
 
 Maya 2026向けのカメラシーケンサー拡張ツールです。Maya標準のShotを使って、カットの並べ替え、色分け、マーカー、音声プレビュー、画像連番の書き出しができます。
 
-![V48の基本の使い方](./v48-quick-start.png)
+<img width="1536" height="1024" alt="Mayaショット編集の基本手順" src="https://github.com/user-attachments/assets/9f64ac5f-dc13-4a7f-a9eb-036e13a9ce23" /># Maya カメラシーケンサー カラーエディター V48
+
 
 ## 起動方法
 
