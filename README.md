@@ -1,4 +1,8 @@
 
+
+https://github.com/user-attachments/assets/19754ef4-8a64-4798-bb23-aa39c1e201ad
+
+
 Maya 2026向けのカメラシーケンサー拡張ツールです。Maya標準のShotを使って、カットの並べ替え、色分け、マーカー、音声プレビュー、画像連番の書き出しができます。
 
 <img width="1536" height="1024" alt="Mayaショット編集の基本手順" src="https://github.com/user-attachments/assets/9f64ac5f-dc13-4a7f-a9eb-036e13a9ce23" /># Maya カメラシーケンサー カラーエディター V48
